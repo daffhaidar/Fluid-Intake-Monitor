@@ -1,0 +1,135 @@
+/* Mobile-first responsive design */
+
+/* Base mobile styles (320px and up) */
+.language-toggle {
+  background: none;
+  border: 2px solid var(--border-color);
+  border-radius: 22px;
+  padding: 3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 44px;
+  min-width: 80px;
+}
+
+.language-toggle:hover {
+  border-color: var(--primary-color);
+  transform: scale(1.02);
+}
+
+.language-toggle:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.language-toggle-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 3px;
+  justify-content: space-between;
+}
+
+.lang-option {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+  min-width: 20px;
+  text-align: center;
+  line-height: 1;
+}
+
+.lang-option.active {
+  color: var(--primary-color);
+}
+
+.toggle-slider {
+  position: relative;
+  width: 28px;
+  height: 14px;
+  background-color: var(--surface-color);
+  border-radius: 7px;
+  transition: background-color 0.3s ease;
+}
+
+.slider-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 10px;
+  height: 10px;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.slider-thumb.slide-right {
+  transform: translateX(14px);
+}
+
+/* Small mobile (375px and up) */
+@media (min-width: 375px) {
+  .language-toggle {
+    border-radius: 24px;
+    padding: 4px;
+    min-width: 85px;
+  }
+
+  .language-toggle-content {
+    gap: 7px;
+    padding: 0 4px;
+  }
+
+  .lang-option {
+    font-size: 13px;
+    min-width: 22px;
+  }
+
+  .toggle-slider {
+    width: 30px;
+    height: 15px;
+    border-radius: 7.5px;
+  }
+
+  .slider-thumb {
+    width: 11px;
+    height: 11px;
+  }
+
+  .slider-thumb.slide-right {
+    transform: translateX(15px);
+  }
+}
+
+/* Large mobile (480px and up) */
+@media (min-width: 480px) {
+  .language-toggle {
+    border-radius: 25px;
+    min-width: 90px;
+  }
+
+  .language-toggle-content {
+    gap: 8px;
+  }
+
+  .lang-option {
+    font-size: 14px;
+    min-width: 24px;
+  }
+
+  .toggle-slider {
+    width: 32px;
+    height: 16px;
+    border-radius: 8px;
+  }
+
+  .slider-thumb {
+    width: 12px;
+    height: 12px;
+  }
+
+  .slider-thumb.slide-right {
+    transform: translateX(16px);
+  }
+}

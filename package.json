@@ -1,0 +1,29 @@
+{
+  "name": "fluid-intake-monitor",
+  "version": "1.0.0",
+  "description": "A web application to monitor daily fluid intake with personalized recommendations",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && venv\\Scripts\\activate && python manage.py runserver",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "cd backend && pip install -r requirements.txt && cd ../frontend && npm install",
+    "test": "cd frontend && npm test",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/fluid-intake-monitor.git"
+  },
+  "keywords": [
+    "health",
+    "fluid-intake",
+    "react",
+    "django",
+    "web-app"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

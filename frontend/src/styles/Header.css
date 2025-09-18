@@ -1,0 +1,121 @@
+.header {
+  background: var(--gradient-bg);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.app-title {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Mobile-first responsive design */
+
+/* Base mobile styles (320px and up) */
+@media (min-width: 320px) {
+  .header {
+    padding: 0.75rem 0;
+  }
+
+  .header-content {
+    padding: 0 1rem;
+    flex-wrap: nowrap;
+  }
+
+  .app-title {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-right {
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+}
+
+/* Small mobile (375px and up) */
+@media (min-width: 375px) {
+  .header-content {
+    padding: 0 1.25rem;
+  }
+
+  .app-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* Large mobile (480px and up) */
+@media (min-width: 480px) {
+  .header {
+    padding: 0.875rem 0;
+  }
+
+  .app-title {
+    font-size: 1.3rem;
+  }
+
+  .header-right {
+    gap: 0.75rem;
+  }
+}
+
+/* Tablet (768px and up) */
+@media (min-width: 768px) {
+  .header {
+    padding: 1rem 0;
+  }
+
+  .header-content {
+    padding: 0 2rem;
+  }
+
+  .app-title {
+    font-size: 1.6rem;
+  }
+
+  .header-right {
+    gap: 1rem;
+  }
+}
+
+/* Desktop (1024px and up) */
+@media (min-width: 1024px) {
+  .app-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* Large desktop (1200px and up) */
+@media (min-width: 1200px) {
+  .header-content {
+    padding: 0 1rem;
+  }
+}
