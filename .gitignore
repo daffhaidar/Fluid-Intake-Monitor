@@ -142,3 +142,4 @@ start-dev.bat
 
 # Summary files
 *_SUMMARY.md
+.vercel

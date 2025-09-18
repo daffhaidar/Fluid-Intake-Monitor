@@ -115,7 +115,7 @@ const ResultDisplay = ({ result, isVisible }) => {
   const overflowWidth = Math.max(0, Math.min(displayPercentage - 100, 50));
 
   return (
-    <section className={`result-display ${isVisible ? "visible" : ""}`} role="region" aria-labelledby="result-heading" aria-live="polite">
+    <section className={`result-display ${isVisible ? "visible" : ""}`} aria-labelledby="result-heading" aria-live="polite">
       <div className={`result-card ${statusColor}`}>
         {/* Status Header with Icon and Percentage */}
         <header className="result-header">
